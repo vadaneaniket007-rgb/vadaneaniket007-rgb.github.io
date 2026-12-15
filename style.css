@@ -1,0 +1,178 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8%;
+  background: rgba(15, 23, 42, 0.95);
+  border-bottom: 1px solid #1e293b;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+.logo span {
+  color: #facc15;
+}
+
+.menu a {
+  color: #e2e8f0;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #38bdf8;
+}
+
+.hero {
+  text-align: center;
+  padding: 110px 20px;
+  background: linear-gradient(135deg, #0f172a, #1e3a8a);
+}
+
+.hello {
+  color: #facc15;
+  font-size: 1.2rem;
+}
+
+.hero h1 {
+  font-size: 3.2rem;
+  color: #38bdf8;
+}
+
+.hero h2 {
+  font-size: 1.3rem;
+  font-weight: normal;
+  margin: 10px 0;
+}
+
+.tagline {
+  color: #94a3b8;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.primary {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.secondary {
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.section.alt {
+  background: #111c33;
+}
+
+.section h3 {
+  font-size: 2rem;
+  color: #facc15;
+  margin-bottom: 25px;
+}
+
+.section > p {
+  max-width: 650px;
+  margin: 0 auto 20px;
+  color: #cbd5e1;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #1e293b;
+  padding: 25px 40px;
+  border-radius: 14px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 25px rgba(56, 189, 248, 0.25);
+}
+
+.project {
+  max-width: 300px;
+  text-align: left;
+}
+
+.project h4 {
+  color: #38bdf8;
+  margin-bottom: 8px;
+}
+
+.project p {
+  font-weight: normal;
+  color: #94a3b8;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  background: #0b1220;
+  color: #94a3b8;
+}
+
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .menu a {
+    margin-left: 10px;
+    font-size: 0.9rem;
+  }
+}
